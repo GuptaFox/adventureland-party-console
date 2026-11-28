@@ -30,7 +30,7 @@ jobs:
           load: true
           tags: ghcr.io/guptafox/adventureland-party-console:latest
           build-args: |
-            RELEASE_VERSION=nas-${{ github.sha }}
+            RELEASE_VERSION=1.4.${{ github.run_number }}
             RELEASE_COMMIT=${{ github.sha }}
             RELEASE_REPOSITORY=GuptaFox/adventureland-party-console
           cache-from: type=gha
